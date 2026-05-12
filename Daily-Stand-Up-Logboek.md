@@ -21,3 +21,13 @@
 | Illia | Database aangemaakt | Eerste versie van API | Backend | Leren |
 
 ---
+
+| Datum: | 12/05/2026 | Tijd: | 10:05 |       |
+| ------ | ---------- | ----- | ----- | ----- |
+| **Scrummaster** | Yaroslav |       |
+| **Product Owner** | Debbie |       |
+| **Naam** | **Wat heb ik gisteren gedaan?** | **Wat ga ik vandaag doen?** | **Welke obstakels houden mij tegen?** | **Afspraken om obstakels weg te nemen** |
+| Yaro | x | Illia helpen met API review + denken aan design verbetering | School | x |
+| Illia | x | DB refinen, API reviewen | Backend | Leren |
+
+---
