@@ -57,7 +57,7 @@
 | **Scrummaster** | Yaroslav |       |
 | **Product Owner** | Debbie |       |
 | **Naam** | **Wat heb ik gisteren gedaan?** | **Wat ga ik vandaag doen?** | **Welke obstakels houden mij tegen?** | **Afspraken om obstakels weg te nemen** |
-| Yaro | Beoordelaars en Studenten importeren | Beoordelaars en Studenten importeren en DB refinen | School | x |
+| Yaro | Beoordelaars en Studenten importeren | Beoordelaars en Studenten importeren en DB refinen/verbeteren | School | x |
 | Illia | Beoordelaars en Studenten probeerde te importeren, maar dat lukte niet | diepduiken in theorie | Backend | Leren |
 
 ---
