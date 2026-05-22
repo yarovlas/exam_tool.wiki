@@ -31,3 +31,33 @@
 | Illia | x | DB refinen, API reviewen | Backend | Leren |
 
 ---
+
+| Datum: | 20/05/2026 | Tijd: | 10:00 |       |
+| ------ | ---------- | ----- | ----- | ----- |
+| **Scrummaster** | Yaroslav |       |
+| **Product Owner** | Debbie |       |
+| **Naam** | **Wat heb ik gisteren gedaan?** | **Wat ga ik vandaag doen?** | **Welke obstakels houden mij tegen?** | **Afspraken om obstakels weg te nemen** |
+| Yaro | Sprint review + planning aanpassen | Kleurcodering toevoegen aan de calendar component | School | x |
+| Illia | Sprint review | Beoordelaars en Studenten importeren | Backend | Leren |
+
+---
+
+| Datum: | 21/05/2026 | Tijd: | 10:30 |       |
+| ------ | ---------- | ----- | ----- | ----- |
+| **Scrummaster** | Yaroslav |       |
+| **Product Owner** | Debbie |       |
+| **Naam** | **Wat heb ik gisteren gedaan?** | **Wat ga ik vandaag doen?** | **Welke obstakels houden mij tegen?** | **Afspraken om obstakels weg te nemen** |
+| Yaro | Kleurcodering toegevoegt | Illia helplen met back (Beoordelaars en Studenten importeren) | School | x |
+| Illia | Beoordelaars en Studenten probeerde te importeren | Beoordelaars en Studenten importeren | Backend | Leren |
+
+---
+
+| Datum: | 22/05/2026 | Tijd: | 10:40 |       |
+| ------ | ---------- | ----- | ----- | ----- |
+| **Scrummaster** | Yaroslav |       |
+| **Product Owner** | Debbie |       |
+| **Naam** | **Wat heb ik gisteren gedaan?** | **Wat ga ik vandaag doen?** | **Welke obstakels houden mij tegen?** | **Afspraken om obstakels weg te nemen** |
+| Yaro | Beoordelaars en Studenten importeren | Beoordelaars en Studenten importeren en DB refinen | School | x |
+| Illia | Beoordelaars en Studenten probeerde te importeren, maar dat lukte niet | diepduiken in theorie | Backend | Leren |
+
+---
