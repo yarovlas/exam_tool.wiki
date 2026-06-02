@@ -61,3 +61,15 @@
 | Illia | Beoordelaars en Studenten probeerde te importeren, maar dat lukte niet | diepduiken in theorie | Backend | Leren |
 
 ---
+
+---
+
+| Datum: | 02/06/2026 | Tijd: | 13:13 |       |
+| ------ | ---------- | ----- | ----- | ----- |
+| **Scrummaster** | Illia |       |
+| **Product Owner** | Debbie |       |
+| **Naam** | **Wat heb ik gisteren gedaan?** | **Wat ga ik vandaag doen?** | **Welke obstakels houden mij tegen?** | **Afspraken om obstakels weg te nemen** |
+| Yaro | Sprintreview | Studentexamen relatie uitvoeren in frontend | School | x |
+| Illia | Sprintreview | API voor student-exam koppeling  | Backend | Leren |
+
+---
