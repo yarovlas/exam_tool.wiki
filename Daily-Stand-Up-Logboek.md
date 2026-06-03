@@ -73,3 +73,13 @@
 | Illia | Sprintreview | API voor student-exam koppeling  | Backend | Leren |
 
 ---
+
+| Datum: | 03/06/2026 | Tijd: | 13:30 |       |
+| ------ | ---------- | ----- | ----- | ----- |
+| **Scrummaster** | Illia |       |
+| **Product Owner** | Debbie |       |
+| **Naam** | **Wat heb ik gisteren gedaan?** | **Wat ga ik vandaag doen?** | **Welke obstakels houden mij tegen?** | **Afspraken om obstakels weg te nemen** |
+| Yaro | Studentexamen relatie uitvoeren in frontend | Student-examen koppeling afronden, Studentenoverzicht ontwikkelen en de backlog verfijnen door backend-taken verder op te splitsen | School | x |
+| Illia | API voor student-exam koppeling | API voor student-exam koppeling verder ontwikkelen en een student-CRUD API met zoek- en filterfunctionaliteit implementeren | Backend | Leren |
+
+---
