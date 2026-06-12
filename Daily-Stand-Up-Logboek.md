@@ -93,3 +93,13 @@
 | Illia | API voor student-exam koppeling verder ontwikkelen en een student-CRUD API met zoek- en filterfunctionaliteit implementeren | API voor student-exam koppeling verder ontwikkelen en API voor opdracht- en product-CRUD | Backend | Leren |
 
 ---
+
+| Datum: | 12/06/2026 | Tijd: | 13:28 |       |
+| ------ | ---------- | ----- | ----- | ----- |
+| **Scrummaster** | Illia |       |
+| **Product Owner** | Debbie |       |
+| **Naam** | **Wat heb ik gisteren gedaan?** | **Wat ga ik vandaag doen?** | **Welke obstakels houden mij tegen?** | **Afspraken om obstakels weg te nemen** |
+| Yaro | Opdrachten maken en studenten koppelen | Opdrachten maken en studenten koppelen | School | x |
+| Illia | API voor student-exam koppeling verder ontwikkelen en API voor opdracht- en product-CRUD | API voor student-exam verbeteren | Backend | Leren |
+
+---
